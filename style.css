@@ -1,0 +1,107 @@
+body{
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+nav{
+    background: #007bff;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav h2{
+    color: white;
+    margin: 0;
+    margin-right: auto;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+/* Main Container */
+.container{
+    width: 80%;
+    margin: auto;
+    margin-top: 30px;
+}
+
+/* Login Box */
+.login-container{
+    width: 350px;
+    background: white;
+    padding: 30px;
+    margin: 100px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+.login-container h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+input{
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Button */
+button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover{
+    background: #0056b3;
+}
+
+/* Dashboard Cards */
+.card-box{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.card{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.card h2{
+    margin-bottom: 10px;
+}
+
+.card p{
+    font-size: 30px;
+    font-weight: bold;
+    color: #007bff;
+}
